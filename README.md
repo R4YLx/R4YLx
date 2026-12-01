@@ -1,4 +1,4 @@
-🌱 Software Engineer
-🎶 Music enthusiast & retired DJ/producer
-🕹 Avid gamer
+🌱 Software Engineer <br/>
+🎶 Music enthusiast & retired DJ/producer <br/>
+🕹 Avid gamer <br/>
 🥊 Nak Muay
